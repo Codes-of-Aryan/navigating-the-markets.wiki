@@ -24,5 +24,7 @@ In the following section you will find documentation of the Trading Agents used 
 
 In the following section you will find documentation of the FinLLM used in the application:
 
--[FinLLM](https://github.com/Codes-of-Aryan/navigating-the-markets/wiki/FINLLM-Data-Preparation-Documentation)
-
+- [FINLLM Data Preparation](https://github.com/Codes-of-Aryan/navigating-the-markets/wiki/FINLLM-Data-Preparation-Documentation)
+- [FINLLM Get News]()
+- [FINLLM Prompt Generation]()
+- [FINLLM Response]()
