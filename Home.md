@@ -22,3 +22,7 @@ In the following section you will find documentation of the Trading Agents used 
 - [Moving Average Agent](https://github.com/Codes-of-Aryan/navigating-the-markets/wiki/Moving-Average-Documentation)
 - [Deep Evolution Strategy](https://github.com/Codes-of-Aryan/navigating-the-markets/wiki/Deep-Evolution-Strategy-Documentation)
 
+In the following section you will find documentation of the FinLLM used in the application:
+
+-[FinLLM](https://github.com/Codes-of-Aryan/navigating-the-markets/wiki/FINLLM-Data-Preparation-Documentation)
+
